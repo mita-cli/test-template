@@ -1,0 +1,9 @@
+{
+  "name": "template-placeholder",
+  "version": "1.0.0",
+  "description": "A mita test template",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js"
+  }
+}

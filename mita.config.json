@@ -1,0 +1,10 @@
+{
+  "name": "test-template",
+  "type": "node",
+  "minNodeVersion": "18.0.0",
+  "install": "npm install",
+  "dev": "node server.js",
+  "postInstall": ["cp .env.example .env"],
+  "openBrowser": false,
+  "port": 3000
+}
